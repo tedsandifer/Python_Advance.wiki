@@ -18,7 +18,7 @@ Now we will open the Camera Suit Gui and setup our Camera and rig to be built.
 
 2.3 Set the Focal Length - this can be changed at any time
 
-2.4 Turn the Depth of Field on - by default it is turned off. There is a Blue cirle on the cam rig that will set the Focal distance and can be animated.
+2.4 Turn the Depth of Field on if desired - by default it is turned off. There is a Blue cirle on the cam rig that will set the Focal distance and can be animated.
 
 2.5 The Near clip and Far clip can be set here as well. 
 
