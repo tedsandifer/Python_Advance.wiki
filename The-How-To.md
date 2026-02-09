@@ -4,6 +4,8 @@ First step is to create a folder structure via the Scene builder. This way we ca
 
 1.1 Press the Build Scene shelf button - this will create the necessary folder structure
 
+![1 1](https://github.com/user-attachments/assets/695f9f70-4a4a-471b-a731-89410e9be44b)
+
 Now we will open the Camera Suit Gui and setup our Camera and rig to be built.
 
 2.1 Open the Camera Suite Gui by pressing the shelf button
@@ -17,3 +19,4 @@ Now we will open the Camera Suit Gui and setup our Camera and rig to be built.
 2.5 The Near clip and Far clip can be set here as well. 
 
 2.6 Hit "CREATE" to build the camera.
+![1 2_edit](https://github.com/user-attachments/assets/1584c420-51a3-4300-b339-057ce729f9c6)
