@@ -24,3 +24,8 @@ Now we will open the Camera Suit Gui and setup our Camera and rig to be built.
 
 2.6 Hit "CREATE" to build the camera.
 
+Hazza! We have a camera with rig!
+
+The camera automatically goes into the CAMERA folder. 
+
+![1 3](https://github.com/user-attachments/assets/943fe022-711d-4665-8853-b6836844edb7)
